@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "releasedAt": "2026-12-21T20:30:00Z",
-  "notes": "Assinador Eletrônico para Empresas (CNPJ + CPF do representante), lembrete +5min e continuidade inteligente do Atendedor IA, novo layout mobile com ícones SVG, manual interativo completo, vídeo explicativo de configuração/segurança e auto-atualização via GitHub.",
+  "version": "1.2.1",
+  "releasedAt": "2026-12-21T22:25:00Z",
+  "notes": "Liberação de orçamento em PDF para itens sem restrição (bloqueio apenas com itens protegidos), atendimento imediato ao chamar pelo nome no horário configurado, lembrete +5min na fila sem zerar contagem, Assinador CNPJ+CPF, vídeo no template e auto-atualização via GitHub.",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
