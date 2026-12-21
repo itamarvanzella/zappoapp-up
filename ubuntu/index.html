@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZappoApp para Linux Ubuntu — Instalador Automático</title>
+  <link rel="icon" type="image/png" href="../app-icon-192.png" />
+  <style>
+    :root {
+      --bg: #08101e;
+      --card: #111c33;
+      --card2: #162442;
+      --border: #22355c;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --ubuntu: #e95420;
+      --brand: #00d084;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: radial-gradient(circle at top center, #2b1824 0%, var(--bg) 58%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 26px 16px 64px; }
+    .hero {
+      border-radius: 22px;
+      overflow: hidden;
+      background: var(--card);
+      border: 1px solid var(--border);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.5);
+      margin-bottom: 22px;
+    }
+    .hero-banner { width: 100%; max-height: 280px; object-fit: cover; display: block; background: #0c1729; }
+    .hero-content { padding: 24px 26px 28px; text-align: center; }
+    .hero-content h1 { margin: 0 0 8px; font-size: clamp(1.45rem, 3vw, 2.05rem); }
+    .hero-content p { margin: 0 auto 18px; max-width: 660px; color: var(--muted); }
+    .cmd-box {
+      background: #060b16;
+      border: 1.5px solid rgba(233, 84, 32, 0.55);
+      border-radius: 14px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      text-align: left;
+      margin: 14px 0 18px;
+    }
+    .cmd-box code {
+      color: #7dd3fc;
+      font-family: Consolas, "Fira Code", monospace;
+      font-size: 0.94rem;
+      word-break: break-all;
+      flex: 1;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+      font-weight: 800;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-ubuntu {
+      background: linear-gradient(90deg, #e95420, #f59e0b);
+      color: #fff;
+      box-shadow: 0 10px 24px rgba(233, 84, 32, 0.35);
+    }
+    .btn-primary {
+      background: linear-gradient(90deg, #00c47a, #009be0);
+      color: #fff;
+    }
+    .btn-secondary {
+      background: var(--card2);
+      color: #fff;
+      border: 1px solid var(--border);
+    }
+    .cta-row { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    .card h2 { margin: 0 0 10px; font-size: 1.22rem; }
+    .card ol, .card ul { margin: 0; padding-left: 22px; }
+    .card li { margin-bottom: 8px; }
+    code.inline {
+      background: #0a1020;
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 6px;
+      color: #7dd3fc;
+      font-family: Consolas, monospace;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 0.84rem; margin-top: 22px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <img class="hero-banner" src="../zappoapp-banner.jpg" alt="ZappoApp para Linux Ubuntu" />
+      <div class="hero-content">
+        <h1>🐧 ZappoApp Completo para Linux Ubuntu</h1>
+        <p>Compatível com <strong>Ubuntu 22.04 / 24.04 LTS</strong> (Desktop ou Servidor) e Debian. Instala tudo automaticamente: Node.js, escolha entre <strong>SQLite ou PostgreSQL</strong> conforme a configuração do PC e serviço <code>systemd</code>.</p>
+
+        <div class="cmd-box">
+          <code id="ubuntu-cmd">curl -fsSL https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ubuntu/instalar.sh | sudo bash</code>
+          <button type="button" class="btn btn-ubuntu" id="btn-copy">📋 Copiar Comando</button>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="./instalar.sh?v=1.1.1" download="zappoapp-ubuntu-instalar.sh">⬇️ Baixar Script Instalador (.sh)</a>
+          <a class="btn btn-secondary" href="../">🪟 Voltar para Windows / Downloads</a>
+          <a class="btn btn-secondary" href="../MANUAL-ZAPPOAPP.html" target="_blank">📖 Manual Passo a Passo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🚀 Como instalar no Ubuntu em 3 passos</h2>
+      <ol>
+        <li>Abra o <strong>Terminal</strong> no seu Ubuntu (atalho <code class="inline">Ctrl + Alt + T</code>).</li>
+        <li>Clique em <strong>📋 Copiar Comando</strong> acima, cole no terminal (<code class="inline">Ctrl + Shift + V</code>) e aperte <strong>Enter</strong>.</li>
+        <li>Digite sua senha do Ubuntu, informe o nome da empresa e escolha <strong>SQLite</strong> ou <strong>PostgreSQL</strong> (o instalador mede sua RAM e CPU e recomenda automaticamente). Ao finalizar, acesse <code class="inline">http://127.0.0.1:3000</code> com <code class="inline">admin</code> / <code class="inline">admin123</code>!</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>⚙️ Comandos criados automaticamente no Ubuntu</h2>
+      <ul>
+        <li><code class="inline">zappoapp-status</code> — Mostra se o servidor está online e o IP da rede local para a equipe acessar.</li>
+        <li><code class="inline">zappoapp-logs</code> — Acompanha os logs de funcionamento em tempo real.</li>
+        <li><code class="inline">zappoapp-iniciar</code> / <code class="inline">zappoapp-parar</code> / <code class="inline">zappoapp-reiniciar</code> — Controle rápido do serviço <code class="inline">systemd</code>.</li>
+        <li><code class="inline">zappoapp-desinstalar</code> — Remove completamente do Ubuntu (com opção de apagar banco SQLite/PostgreSQL sem deixar rastros).</li>
+      </ul>
+    </section>
+
+    <footer>ZappoApp — 6 meses grátis · depois Licença Vitalícia · Windows, Linux Ubuntu e Android</footer>
+  </div>
+
+  <script>
+    document.getElementById('btn-copy').onclick = async () => {
+      const txt = document.getElementById('ubuntu-cmd').textContent.trim();
+      try {
+        await navigator.clipboard.writeText(txt);
+        const btn = document.getElementById('btn-copy');
+        btn.textContent = '✅ Comando Copiado!';
+        setTimeout(() => { btn.textContent = '📋 Copiar Comando'; }, 2500);
+      } catch (e) {
+        prompt('Copie o comando abaixo:', txt);
+      }
+    };
+  </script>
+</body>
+</html>

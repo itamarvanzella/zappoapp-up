@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZappoApp Servidor Android — Instale e Use no Celular</title>
+  <link rel="icon" type="image/png" href="../app-icon-192.png" />
+  <style>
+    :root {
+      --bg: #08101e;
+      --card: #111c33;
+      --card2: #162442;
+      --border: #22355c;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --brand: #00d084;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: radial-gradient(circle at top center, #132548 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 26px 16px 64px; }
+    .hero {
+      border-radius: 22px;
+      overflow: hidden;
+      background: var(--card);
+      border: 1px solid var(--border);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.5);
+      margin-bottom: 22px;
+    }
+    .hero-banner { width: 100%; max-height: 290px; object-fit: cover; display: block; background: #0c1729; }
+    .hero-content { padding: 26px 24px 30px; text-align: center; }
+    .badge {
+      display: inline-block;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: rgba(0, 208, 132, 0.16);
+      border: 1px solid rgba(0, 208, 132, 0.45);
+      color: #6ee7b7;
+      font-weight: 800;
+      font-size: 0.82rem;
+      margin-bottom: 10px;
+    }
+    .hero-content h1 { margin: 0 0 10px; font-size: clamp(1.45rem, 3.1vw, 2.05rem); }
+    .hero-content p { margin: 0 auto 20px; max-width: 680px; color: var(--muted); }
+    .cta-row { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 15px 24px;
+      border-radius: 14px;
+      font-size: 1rem;
+      font-weight: 800;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: linear-gradient(90deg, #00c47a, #009be0);
+      color: #fff;
+      box-shadow: 0 12px 28px rgba(0, 196, 122, 0.36);
+    }
+    .btn-secondary {
+      background: var(--card2);
+      color: #fff;
+      border: 1px solid var(--border);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    .card h2 { margin: 0 0 10px; font-size: 1.2rem; }
+    .card ol, .card ul { margin: 0; padding-left: 22px; }
+    .card li { margin-bottom: 9px; }
+    code {
+      background: #0a1020;
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 6px;
+      color: #7dd3fc;
+      font-family: Consolas, monospace;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 0.84rem; margin-top: 22px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <img class="hero-banner" src="../zappoapp-banner.jpg" alt="ZappoApp Servidor Android" />
+      <div class="hero-content">
+        <div class="badge">✨ v2.0 · 100% AUTÔNOMO · UM ÚNICO APLICATIVO</div>
+        <h1>📱 Transforme seu Celular Android em Servidor ZappoApp</h1>
+        <p><strong>Instale e use!</strong> Um único aplicativo completo com servidor e banco SQLite integrados — sem programas extras e sem precisar digitar comandos.</p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Servidor.apk?v=2.2.0" download="ZappoApp-Servidor.apk">⬇️ Baixar App ZappoApp Servidor (.apk)</a>
+          <a class="btn btn-secondary" href="../">💻 Versão PC (Windows &amp; Ubuntu)</a>
+          <a class="btn btn-secondary" href="../MANUAL-ZAPPOAPP.html" target="_blank">📖 Manual Passo a Passo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🚀 Como instalar em 3 toques (sem comandos!)</h2>
+      <ol>
+        <li>Baixe e instale o arquivo <strong>ZappoApp-Servidor.apk</strong> acima no seu celular Android (64-bit).</li>
+        <li>Abra o app <strong>ZappoApp Servidor</strong>, toque em <strong>⬇️ Instalar / Atualizar</strong>, informe o nome da sua empresa e toque em <strong>🚀 Instalar / Atualizar Agora</strong>.</li>
+        <li>Aguarde a barra chegar em <strong>100%</strong> (você pode até trocar de app!) e toque em <strong>💻 Abrir Painel ZappoApp Agora</strong> — entre com <code>admin</code> / <code>admin123</code> e crie sua senha pessoal!</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>✅ Tudo incluído no App de Gestão v2.0</h2>
+      <ul>
+        <li><strong>Tudo integrado em 1 app:</strong> servidor completo e banco SQLite prontos sem precisar instalar programas extras.</li>
+        <li><strong>Sempre online:</strong> mantém o WhatsApp e a equipe conectados mesmo com a tela bloqueada ou trocando de aplicativo.</li>
+        <li><strong>Monitor de Hardware ao vivo:</strong> acompanha CPU, Memória RAM, Armazenamento e Bateria/Temperatura em tempo real.</li>
+        <li><strong>Logs &amp; Erros integrados:</strong> visualize, filtre e copie todos os logs da aplicação dentro do próprio app.</li>
+        <li><strong>Desinstalação limpa:</strong> opção de manter ou apagar o banco de dados sem deixar rastros.</li>
+      </ul>
+    </section>
+
+    <footer>ZappoApp Servidor Android v2.0 · 6 meses grátis · depois Licença Vitalícia · Banco SQLite</footer>
+  </div>
+</body>
+</html>

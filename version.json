@@ -1,0 +1,14 @@
+{
+  "version": "1.2.0",
+  "releasedAt": "2026-12-21T20:30:00Z",
+  "notes": "Assinador Eletrônico para Empresas (CNPJ + CPF do representante), lembrete +5min e continuidade inteligente do Atendedor IA, novo layout mobile com ícones SVG, manual interativo completo, vídeo explicativo de configuração/segurança e auto-atualização via GitHub.",
+  "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
+  "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
+  "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
+  "ubuntuInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ubuntu/instalar.sh",
+  "serverTarUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/android/zappoapp-server.tar.gz",
+  "androidApkVersion": "2.2.0",
+  "androidApkUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Servidor.apk",
+  "androidBundleUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/android/zappoapp-android-bundle.zip",
+  "manualUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/MANUAL-ZAPPOAPP.html"
+}

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manual Completo de Instalação, Configuração &amp; Segurança — ZappoApp</title>
+  <link rel="icon" type="image/png" href="./app-icon-192.png" />
+  <style>
+    :root {
+      --bg: #0b1322;
+      --card: #121d33;
+      --card2: #172542;
+      --border: #243659;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --brand: #00d084;
+      --brand2: #00a8e8;
+      --warn: #f59e0b;
+      --danger: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: linear-gradient(180deg, #09111f 0%, #0f1b30 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 24px 18px 68px; }
+    .hero {
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--card);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      margin-bottom: 24px;
+    }
+    .hero img { width: 100%; max-height: 310px; object-fit: cover; display: block; background: #0c1729; }
+    .hero-body { padding: 22px 26px 26px; }
+    .hero-body h1 { margin: 0 0 8px; font-size: clamp(1.45rem, 3vw, 2.05rem); }
+    .hero-body p { margin: 0 0 14px; color: var(--muted); font-size: 1rem; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .toc a {
+      text-decoration: none;
+      color: #fff;
+      background: var(--card2);
+      border: 1px solid var(--border);
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: border-color .15s, background .15s;
+    }
+    .toc a:hover { border-color: var(--brand); background: rgba(0, 208, 132, 0.14); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1.28rem;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      color: #ffffff;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      background: rgba(0, 208, 132, 0.18);
+      color: #6ee7b7;
+      border: 1px solid rgba(0, 208, 132, 0.4);
+    }
+    .badge.opt { background: rgba(0, 168, 232, 0.16); color: #7dd3fc; border-color: rgba(0, 168, 232, 0.4); }
+    .badge.req { background: rgba(245, 158, 11, 0.18); color: #fcd34d; border-color: rgba(245, 158, 11, 0.45); }
+    .badge.sec { background: rgba(239, 68, 68, 0.18); color: #fca5a5; border-color: rgba(239, 68, 68, 0.45); }
+    .steps { margin: 12px 0 0; padding-left: 20px; }
+    .steps li { margin-bottom: 10px; }
+    .tip, .warn-box, .sec-box {
+      margin-top: 14px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+    }
+    .tip {
+      background: rgba(0, 168, 232, 0.1);
+      border: 1px solid rgba(0, 168, 232, 0.35);
+      color: #e0f2fe;
+    }
+    .warn-box {
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      color: #fef3c7;
+    }
+    .sec-box {
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #d1fae5;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 12px; }
+    .mini-card {
+      background: var(--card2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .mini-card h3 { margin: 0 0 6px; font-size: 1rem; color: #fff; }
+    .mini-card p, .mini-card li { font-size: 0.9rem; color: #cbd5e1; margin: 0; }
+    code {
+      background: #0a1020;
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-family: Consolas, monospace;
+      color: #7dd3fc;
+      font-size: 0.88em;
+      word-break: break-word;
+    }
+    .video-wrap {
+      margin-top: 14px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #050a14;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrap video {
+      width: 100%;
+      display: block;
+      max-height: 520px;
+      background: #050a14;
+    }
+    a.ext { color: #7dd3fc; font-weight: 700; }
+    .btn-back {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #00c47a, #009be0);
+      color: #fff;
+      font-weight: 800;
+      text-decoration: none;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <img src="./zappoapp-banner.jpg" alt="ZappoApp — Múltiplos Atendentes, Um Só WhatsApp" />
+      <div class="hero-body">
+        <h1>📖 Manual Completo de Instalação, Tokens, Módulos &amp; Segurança</h1>
+        <p>Guia passo a passo realista para instalar o <strong>ZappoApp</strong> (Windows, Linux Ubuntu e Android), manter o sistema atualizado pelo GitHub, gerar cada chave/token gratuito, ativar todos os módulos e blindar os dados da sua empresa.</p>
+        <div class="toc">
+          <a href="#video">🎬 Vídeo Guia Completo</a>
+          <a href="#instalacao">1. Instalação &amp; Atualização</a>
+          <a href="#whatsapp-qr">2. WhatsApp QR Code</a>
+          <a href="#meta-api">3. API Oficial Meta</a>
+          <a href="#redes-sociais">4. Instagram &amp; Facebook</a>
+          <a href="#ia">5. IAs (Gemini &amp; Groq)</a>
+          <a href="#google">6. Google Contatos &amp; Drive</a>
+          <a href="#assinador">7. Assinador Eletrônico</a>
+          <a href="#modulos">8. Cobrança, Totem &amp; E-mail</a>
+          <a href="#seguranca">9. Segurança &amp; LGPD</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="video">
+      <h2>🎬 Vídeo Explicativo Completo (Instalação, Tokens, Assinador &amp; Segurança) <span class="badge">ASSISTA EM ~2 MIN</span></h2>
+      <p style="color:var(--muted); margin-top:0;">Veja o passo a passo visual de como obter cada token na Meta, chaves gratuitas de IA, credenciais do Google, requisitos do Assinador Eletrônico e cuidados essenciais de segurança.</p>
+      <div class="video-wrap">
+        <video controls playsinline preload="metadata" poster="./zappoapp-banner.jpg">
+          <source src="/tutorial-configuracao-zappoapp.mp4" type="video/mp4" />
+          <source src="./tutorial-configuracao-zappoapp.mp4" type="video/mp4" />
+          <source src="https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/tutorial-configuracao-zappoapp.mp4" type="video/mp4" />
+          Seu navegador não suporta reprodução de vídeo HTML5.
+        </video>
+      </div>
+    </section>
+
+    <section class="card" id="instalacao">
+      <h2>1. Instalação, Primeiro Acesso &amp; Atualização Automática <span class="badge">WINDOWS · UBUNTU · ANDROID</span></h2>
+      <div class="grid-2">
+        <div class="mini-card">
+          <h3>🪟 Windows (10 / 11 / Server 64-bit)</h3>
+          <ol class="steps" style="margin-top:6px;">
+            <li>Baixe e execute <code>ZappoApp-Setup.exe</code> no repositório oficial.</li>
+            <li>O assistente analisa RAM/CPU e recomenda <strong>SQLite</strong> (leve, 1 arquivo) ou <strong>PostgreSQL 16 Portátil</strong> (alto volume).</li>
+            <li>Tudo é configurado sozinho (Node.js, bibliotecas, banco, Firewall e atalho).</li>
+          </ol>
+        </div>
+        <div class="mini-card">
+          <h3>🐧 Linux Ubuntu / Debian (22.04 / 24.04)</h3>
+          <p>Rode no terminal com <code>sudo</code>:</p>
+          <p style="margin-top:8px;"><code>curl -fsSL https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ubuntu/instalar.sh | sudo bash</code></p>
+          <p style="margin-top:8px;">Cria serviço automático <code>systemd</code> e os comandos <code>zappoapp-status</code>, <code>zappoapp-logs</code>, <code>zappoapp-reiniciar</code> e <code>zappoapp-atualizar</code>.</p>
+        </div>
+        <div class="mini-card">
+          <h3>📱 Android (Servidor Embutido)</h3>
+          <ol class="steps" style="margin-top:6px;">
+            <li>Instale <code>ZappoApp-Servidor.apk</code> (Node.js 24 LTS ARM64 embutido, zero Termux).</li>
+            <li>Toque em <strong>Instalar / Atualizar</strong>, informe o nome da empresa e aguarde iniciar.</li>
+          </ol>
+        </div>
+        <div class="mini-card">
+          <h3>🚀 Como funciona a Atualização Automática</h3>
+          <p>Sempre que uma nova versão for publicada no GitHub oficial (<code>itamarvanzella/zappoapp-up</code>):</p>
+          <ul class="steps" style="margin-top:6px;">
+            <li>Um aviso aparece no topo do painel para administradores (<strong>Nova versão disponível — Atualizar Agora</strong>).</li>
+            <li>A atualização preserva <strong>100% do seu banco de dados</strong>, sessões do WhatsApp, <code>.env</code> e cofre de senhas!</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tip">
+        🔑 <strong>1º acesso ao painel:</strong> abra <code>http://127.0.0.1:3000</code> (ou <code>http://IP-DO-SERVIDOR:3000</code> na rede local) com usuário <code>admin</code> e senha inicial <code>admin123</code>. Na primeira entrada o sistema exige a criação da sua senha forte pessoal.
+      </div>
+    </section>
+
+    <section class="card" id="whatsapp-qr">
+      <h2>2. WhatsApp Grátis (QR Code / Código 8 Letras) <span class="badge opt">SEM CUSTO POR MENSAGEM</span></h2>
+      <ol class="steps">
+        <li>No menu superior direito clique em <strong>Menu → WhatsApp (QR / API Oficial Meta)</strong>.</li>
+        <li>Na aba <strong>WhatsApp Grátis (QR Code)</strong>, clique em <strong>Gerar QR Code</strong> e leia com o WhatsApp do celular (<em>Aparelhos Conectados → Conectar aparelho</em>).</li>
+        <li>Sem câmera? Digite o número com DDD (ex: <code>11999990000</code>) e clique em <strong>Gerar Código</strong> para digitar o código de 8 letras no celular.</li>
+        <li><strong>Linha Auxiliar de Avisos (opcional):</strong> você pode conectar um segundo número na aba <em>WhatsApp Auxiliar (Alertas)</em> apenas para enviar lembretes de fila aos vendedores sem sobrecarregar o número principal.</li>
+      </ol>
+      <div class="warn-box">
+        ⚠️ <strong>Atenção anti-bloqueio:</strong> a conexão por QR Code é não oficial. Mantenha sempre ativa a aba <strong>Proteção Anti-Bloqueio</strong> no menu e evite disparos em massa com chips recém-criados. Para envio em massa, botões e zero risco de banimento, utilize a <strong>API Oficial da Meta</strong>.
+      </div>
+    </section>
+
+    <section class="card" id="meta-api">
+      <h2>3. WhatsApp API Oficial da Meta (Token Permanente EAA...) <span class="badge">OFICIAL · ZERO RISCO</span></h2>
+      <p style="color:var(--muted); margin-top:0;">Siga este roteiro exatamente nesta ordem no portal da Meta:</p>
+      <ol class="steps">
+        <li>Acesse <a class="ext" href="https://developers.facebook.com/apps" target="_blank" rel="noopener">developers.facebook.com/apps</a> → clique em <strong>Criar aplicativo</strong> → escolha o caso de uso <strong>Outro → Empresas (Business)</strong> e vincule ao seu Portfólio Empresarial (Business Manager).</li>
+        <li>Dentro do aplicativo criado, clique em <strong>Adicionar produto → WhatsApp → Configurar</strong>.</li>
+        <li>Em <strong>WhatsApp → Configuração da API</strong>, adicione seu número oficial e copie o <strong>Phone Number ID (Identificação do número de telefone)</strong> e o <strong>WhatsApp Business Account ID (WABA ID)</strong>.</li>
+        <li>Em <strong>Configurações do App → Básico</strong>, clique em <em>Mostrar</em> na <strong>Chave Secreta do Aplicativo (App Secret)</strong> e copie — ela garante que apenas webhooks legítimos da Meta sejam aceitos.</li>
+        <li><strong>Gerar Token Permanente (que não vence em 24h):</strong>
+          <ul style="margin-top:6px;">
+            <li>Abra <a class="ext" href="https://business.facebook.com/settings/system-users" target="_blank" rel="noopener">business.facebook.com → Configurações → Usuários do Sistema</a>.</li>
+            <li>Clique em <strong>Adicionar</strong>, dê um nome (ex: <em>ZappoApp</em>) e selecione a função <strong>Administrador</strong>.</li>
+            <li>Clique em <strong>Atribuir ativos</strong> → selecione seu <strong>Aplicativo</strong> (Controle total) e sua <strong>Conta do WhatsApp</strong> (Controle total).</li>
+            <li>Clique em <strong>Gerar novo token</strong> → selecione o app → expiração <strong>Nunca</strong> → marque as permissões: <code>whatsapp_business_messaging</code> e <code>whatsapp_business_management</code> (e se for usar redes sociais, marque também <code>pages_messaging</code>, <code>pages_show_list</code>, <code>instagram_basic</code> e <code>instagram_manage_messages</code>).</li>
+            <li>Copie o código gerado que começa com <code>EAA...</code>.</li>
+          </ul>
+        </li>
+        <li>No ZappoApp, abra <strong>Menu → WhatsApp → API Oficial da Meta</strong>, cole o <strong>Access Token</strong>, <strong>Phone Number ID</strong>, <strong>WABA ID</strong>, <strong>App Secret</strong> e um <strong>Verify Token</strong> inventado por você (ex: <code>zappo_verify_2026</code>), depois salve.</li>
+        <li>Volte no portal da Meta em <strong>WhatsApp → Configuração (Webhook)</strong>, cole a URL <code>https://seu-dominio.com.br/api/webhook/meta</code> + seu Verify Token, valide e clique em <strong>Gerenciar</strong> para assinar o campo <code>messages</code>.</li>
+      </ol>
+      <div class="tip">
+        🌐 <strong>Dica para acesso externo e Webhook:</strong> para que a Meta envie mensagens ao seu servidor local, seu ZappoApp precisa de um endereço <strong>HTTPS público</strong> (ex.: <strong>Cloudflare Tunnel</strong> gratuito apontando para <code>http://127.0.0.1:3000</code> ou servidor VPS com SSL).
+      </div>
+    </section>
+
+    <section class="card" id="redes-sociais">
+      <h2>4. Instagram Direct &amp; Facebook Messenger <span class="badge opt">OMNICHANNEL UNIFICADO</span></h2>
+      <ol class="steps">
+        <li>Garanta que sua conta do Instagram seja <strong>Profissional (Comercial/Criador)</strong> e esteja vinculada à sua <strong>Página do Facebook</strong>.</li>
+        <li>Ao salvar o <strong>Token Permanente (EAA...)</strong> e o <strong>App Secret</strong> na aba da API Oficial Meta (com as permissões <code>pages_messaging</code>, <code>pages_show_list</code>, <code>instagram_basic</code> e <code>instagram_manage_messages</code>), o ZappoApp já sincroniza os canais automaticamente.</li>
+        <li>No ZappoApp, abra <strong>Menu → Canais &amp; Redes Sociais</strong>, preencha a <strong>URL Pública Base (HTTPS)</strong>, ative Facebook Messenger e Instagram Direct e clique em <strong>Testar</strong>.</li>
+        <li>No portal da Meta (<em>Messenger / Instagram → Webhooks</em>), cadastre a URL <code>https://seu-dominio.com.br/api/webhook/meta-social</code> com o Verify Token configurado e coloque o aplicativo Meta em modo <strong>Ao Vivo (Live)</strong>.</li>
+      </ol>
+    </section>
+
+    <section class="card" id="ia">
+      <h2>5. Chaves de Inteligência Artificial (Google Gemini &amp; Groq Cloud) <span class="badge">PLANOS GRATUITOS</span></h2>
+      <div class="grid-2">
+        <div class="mini-card">
+          <h3>✨ Google Gemini (Recomendado — Texto, Áudio, Visão e Biometria)</h3>
+          <ol class="steps" style="margin-top:6px;">
+            <li>Acesse <a class="ext" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> com sua conta Google.</li>
+            <li>Clique em <strong>Create API key</strong> → escolha ou crie um projeto.</li>
+            <li>Copie a chave que começa com <code>AIza...</code> e cole em <strong>Menu → Bot &amp; IA</strong> (Slot 1).</li>
+          </ol>
+        </div>
+        <div class="mini-card">
+          <h3>⚡ Groq Cloud (Llama + Whisper ultrarrápido de backup)</h3>
+          <ol class="steps" style="margin-top:6px;">
+            <li>Acesse <a class="ext" href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys</a>.</li>
+            <li>Clique em <strong>Create API Key</strong>, dê um nome e copie o código <code>gsk_...</code>.</li>
+            <li>Cole no Slot 2 de <strong>Menu → Bot &amp; IA</strong> para revezamento automático se o limite gratuito de um slot acabar.</li>
+          </ol>
+        </div>
+      </div>
+      <div class="tip">
+        🤖 <strong>Atendedor IA:</strong> após salvar sua chave de IA, você pode ativar o <strong>Atendedor IA</strong> no menu administrativo com nome configurável, horários próprios por dia da semana (até 2 turnos), múltiplos perfis de vendedor com placar comparativo e simulador de testes integrado.
+      </div>
+    </section>
+
+    <section class="card" id="google">
+      <h2>6. Google Contatos &amp; Google Drive (OAuth 2.0 Gratuito) <span class="badge opt">AGENDA &amp; BACKUP NUVEM</span></h2>
+      <ol class="steps">
+        <li>Acesse <a class="ext" href="https://console.cloud.google.com" target="_blank" rel="noopener">console.cloud.google.com</a> e crie um projeto (ex: <em>ZappoApp</em>).</li>
+        <li>No menu lateral vá em <strong>APIs e Serviços → Biblioteca</strong> e ative: <strong>Google People API</strong> (para Contatos), <strong>Google Drive API</strong> (para backups e PDFs assinados) e, se desejar recuperação de senha via Gmail, <strong>Gmail API</strong>.</li>
+        <li>Em <strong>Tela de permissão OAuth</strong>, selecione <strong>Externo</strong>, preencha o nome do app e adicione seu e-mail em <strong>Usuários de teste</strong>.</li>
+        <li>Em <strong>Credenciais → Criar credenciais → ID do cliente OAuth → Aplicativo da Web</strong>, adicione em <em>URIs de redirecionamento autorizados</em>:
+          <ul style="margin-top:6px;">
+            <li><code>https://seu-dominio.com.br/api/google/callback</code> (Agenda/Contatos)</li>
+            <li><code>https://seu-dominio.com.br/api/google-drive/callback</code> (Google Drive)</li>
+            <li><code>https://seu-dominio.com.br/api/recovery-gmail/callback</code> (se usar Gmail para recuperação de senha)</li>
+          </ul>
+        </li>
+        <li>Copie o <strong>ID do cliente (Client ID)</strong> e a <strong>Chave secreta do cliente (Client Secret)</strong> e cole em <strong>Agenda &amp; Google Contatos</strong> / <strong>Backup &amp; Auditoria</strong> / <strong>Assinador</strong>, depois clique em <strong>Conectar Conta Google</strong>.</li>
+      </ol>
+    </section>
+
+    <section class="card" id="assinador">
+      <h2>7. Tudo o que é Necessário para o Assinador Eletrônico Funcionar <span class="badge req">CHECKLIST JURÍDICO</span></h2>
+      <p style="color:var(--muted); margin-top:0;">O Assinador Eletrônico Próprio atende à <strong>MP nº 2.200-2/2001</strong> e à <strong>Lei nº 14.063/2020</strong>, com suporte completo a <strong>Pessoa Física (CPF)</strong> e <strong>Empresa (CNPJ + representante PF)</strong>. Confira o que precisa estar configurado:</p>
+      <ol class="steps">
+        <li><strong>URL Pública com HTTPS (OBRIGATÓRIO):</strong> os navegadores dos clientes no celular <em>bloqueiam câmera (selfie) e GPS</em> em links HTTP comuns. Configure uma URL HTTPS pública (ex.: Cloudflare Tunnel ou proxy reverso com certificado SSL) em <em>Assinador → Configurações → URL Pública Base</em>.</li>
+        <li><strong>WhatsApp Ativo (Meta Oficial ou QR Code):</strong> necessário para enviar automaticamente o link da assinatura, o link do vídeo tutorial (<code>/assinar/como-assinar</code>) e o código OTP de 6 dígitos no WhatsApp do cliente.</li>
+        <li><strong>Chave IA Gemini (ALTAMENTE RECOMENDADO):</strong> realiza a validação de <strong>Prova de Vida 3D (Liveness)</strong> e comparação biométrica facial automática da selfie com o cadastro. Sem a chave IA, a selfie continua sendo salva com hash SHA-256 para conferência manual.</li>
+        <li><strong>Google Drive (RECOMENDADO):</strong> arquiva automaticamente uma cópia de todos os PDFs assinados por <strong>5 anos</strong> na nuvem fora do servidor local.</li>
+        <li><strong>Carimbo de Tempo RFC 3161 (TSA):</strong> já vem integrado e ativo por padrão usando servidores públicos gratuitos (FreeTSA / DigiCert), selando o hash SHA-256 do PDF e das evidências.</li>
+        <li><strong>Assinatura em nome de Empresa (CNPJ):</strong> quando o título/contrato estiver em CNPJ, o sistema valida o CNPJ na entrada, mas exige obrigatoriamente os dados da <strong>Pessoa Física</strong> que assina pela empresa (<em>Nome Completo, CPF pessoal, Cargo/Vínculo e Autorização/Observação</em>), gravando tudo no termo de aceite e no Certificado do PDF.</li>
+        <li><strong>Página Pública de Verificação (<code>/verificar</code>):</strong> qualquer pessoa com o código ou com o arquivo PDF assinado pode validar a autenticidade. Por segurança LGPD, consultas apenas por código exigem confirmar o CPF do signatário ou o CNPJ da empresa.</li>
+      </ol>
+    </section>
+
+    <section class="card" id="modulos">
+      <h2>8. Outros Módulos: Cobrança, Totem &amp; Recuperação de Senha <span class="badge opt">PRONTOS PARA USAR</span></h2>
+      <div class="grid-2">
+        <div class="mini-card">
+          <h3>💸 Disparo de Cobrança (.ods / .xlsx)</h3>
+          <p>Importe planilhas de títulos em aberto, configure templates aprovados na Meta (para envio fora da janela de 24h) ou envie via linha configurada com histórico e controle de retorno.</p>
+        </div>
+        <div class="mini-card">
+          <h3>🏪 Totem de Avaliação (Tablet Android)</h3>
+          <p>Instale o APK do Totem em um tablet na recepção/balcão. O cliente avalia o atendimento com estrelas e áudio opcional; notas baixas geram alerta imediato à gestão.</p>
+        </div>
+        <div class="mini-card">
+          <h3>📧 Recuperação de Senha da Equipe</h3>
+          <p>Em <em>Usuários &amp; Setores → Recuperação de Senha</em>, configure um servidor <strong>SMTP</strong> (ou <strong>Gmail OAuth</strong>) + WhatsApp para envio automático de códigos quando algum usuário esquecer a senha.</p>
+        </div>
+        <div class="mini-card">
+          <h3>🔌 Integração ERP (Webhook / Padrão Santri)</h3>
+          <p>Disponível para enviar boletos, notas ou avisos automáticos do seu ERP via requisição <code>POST</code> autenticada por Hash exclusivo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="seguranca">
+      <h2>9. Orientação Completa sobre Segurança de Dados &amp; LGPD <span class="badge sec">LEITURA OBRIGATÓRIA</span></h2>
+      <div class="sec-box">
+        <strong>🛡️ Como o ZappoApp protege seus dados por padrão:</strong>
+        <ul class="steps" style="margin-top:8px;">
+          <li><strong>Cofre de Segredos Criptografado:</strong> todos os tokens da Meta, chaves de IA (Gemini/Groq), segredos OAuth do Google e senha do PostgreSQL são cifrados em disco (<strong>DPAPI</strong> nativo do Windows no servidor local ou <strong>AES-256-GCM</strong> no Linux/Android) e nunca retornam em texto puro para o navegador.</li>
+          <li><strong>Senhas e Controle de Acesso:</strong> senhas de usuários usam hash criptográfico com sal; ações sensíveis (trocar tokens, restaurar backup, alterar usuários ou atualizar o sistema) exigem confirmação da senha do administrador.</li>
+          <li><strong>LGPD Nativa:</strong> a consulta pública de assinaturas em <code>/verificar</code> mascara CPF/CNPJ e telefone, bloqueia tentativas repetidas contra força bruta e o Atendedor IA possui trava rígida proibindo repassar dados pessoais de clientes ou colaboradores.</li>
+        </ul>
+      </div>
+      <div class="warn-box">
+        <strong>🚨 Boas Práticas Obrigatórias para sua Empresa:</strong>
+        <ol class="steps" style="margin-top:8px;">
+          <li><strong>Troque a senha padrão <code>admin123</code> imediatamente</strong> e crie um usuário individual para cada atendente com permissão apenas nos módulos que ele realmente usa.</li>
+          <li><strong>Sempre use HTTPS ao acessar pela internet:</strong> nunca exponha a porta <code>3000</code> diretamente em HTTP na internet pública. Use <strong>Cloudflare Tunnel</strong> gratuito ou proxy reverso Nginx/Caddy com certificado TLS/SSL.</li>
+          <li><strong>Ative Backup Diário + Senha de Cofre + Google Drive:</strong> em <em>Backup &amp; Auditoria</em>, configure o backup automático diário com senha forte de cofre e pasta externa/Google Drive. Se o disco do PC queimar, seus dados estarão salvos fora da máquina.</li>
+          <li><strong>Nunca compartilhe arquivos sensíveis:</strong> jamais envie a pasta <code>data/</code>, <code>wa-auth/</code>, o arquivo <code>.env</code> ou chaves <code>.jks</code> por WhatsApp, e-mail comum ou repositórios públicos.</li>
+          <li><strong>Mantenha o ZappoApp atualizado:</strong> sempre que o banner de nova versão do GitHub aparecer no painel, aplique a atualização para receber correções de segurança.</li>
+        </ol>
+      </div>
+      <a class="btn-back" href="/">⬅️ Voltar ao Painel de Atendimento</a>
+    </section>
+
+    <footer>
+      ZappoApp — Central Omnichannel Segura · Repositório oficial: <a class="ext" href="https://github.com/itamarvanzella/zappoapp-up" target="_blank" rel="noopener">github.com/itamarvanzella/zappoapp-up</a>
+    </footer>
+  </div>
+</body>
+</html>
