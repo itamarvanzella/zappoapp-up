@@ -1,7 +1,7 @@
 {
-  "version": "1.2.3",
-  "releasedAt": "2026-12-22T11:20:00Z",
-  "notes": "Correção completa de visualização e download de PDFs (remoção de CSP sandbox no assinador, restauração de token em /api/me e visualizador modal) e correção da triagem fora do horário/abertura (identificação automática do setor por contexto e envio para fila geral sem setor em caso de dúvida).",
+  "version": "1.2.4",
+  "releasedAt": "2026-12-22T11:38:00Z",
+  "notes": "Correção da gravação de ligação de voz (.wav + player + transcrição na nota), proteção na URA de espera contra troca falsa de setor, além de visualizador de PDFs e triagem fora do horário/abertura.",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
