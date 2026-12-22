@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "releasedAt": "2026-12-21T22:25:00Z",
-  "notes": "Liberação de orçamento em PDF para itens sem restrição (bloqueio apenas com itens protegidos), atendimento imediato ao chamar pelo nome no horário configurado, lembrete +5min na fila sem zerar contagem, Assinador CNPJ+CPF, vídeo no template e auto-atualização via GitHub.",
+  "version": "1.2.2",
+  "releasedAt": "2026-12-22T00:18:00Z",
+  "notes": "Modais Android acima da barra inferior sem cortar botões no scroll, abas dos módulos uniformes, navegação/Voltar passo a passo e cálculo automático de múltiplo de venda (forro, piso, lona, tubos) na IA e orçamentos.",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
