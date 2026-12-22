@@ -1,7 +1,7 @@
 {
-  "version": "1.2.6",
-  "releasedAt": "2026-12-22T12:00:00Z",
-  "notes": "Visualizador universal no app para fotos (com zoom e giro), vídeos, PDFs e textos/XML, além de suporte completo para documentos seguros (.docx, .xlsx, .csv, .zip) com bloqueio reforçado contra executáveis e vírus.",
+  "version": "1.2.7",
+  "releasedAt": "2026-12-22T15:30:00Z",
+  "notes": "Abertura 100% interna no app (Banco Facial, fotos, PDFs via PDF.js no Android, vídeos, áudios e documentos) sem redirecionar para navegador externo; salvar para Downloads em botão separado.",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
