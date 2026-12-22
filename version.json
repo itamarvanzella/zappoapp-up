@@ -1,7 +1,7 @@
 {
-  "version": "1.2.4",
-  "releasedAt": "2026-12-22T11:38:00Z",
-  "notes": "Correção da gravação de ligação de voz (.wav + player + transcrição na nota), proteção na URA de espera contra troca falsa de setor, além de visualizador de PDFs e triagem fora do horário/abertura.",
+  "version": "1.2.5",
+  "releasedAt": "2026-12-22T11:45:00Z",
+  "notes": "Transcrição de gravações de ligação com separação por interlocutor (🤖 URA, 🎧 Atendente e 🧑 Cliente) e mapa automático de canais por segundo.",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
