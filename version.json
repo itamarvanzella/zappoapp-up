@@ -1,7 +1,7 @@
 {
-  "version": "1.2.12",
-  "releasedAt": "2026-12-23T14:40:00Z",
-  "notes": "Janela unificada de 2h para pergunta de retorno em atendimentos encerrados por inatividade (iniciados pela loja ou com atendente humano).",
+  "version": "1.2.13",
+  "releasedAt": "2026-12-23T15:00:00Z",
+  "notes": "SLA de retorno do atendente ampliado para 30 min e correção ao recuperar atendimentos encerrados (renova o prazo cheio de 30 min sem fechar novamente).",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
