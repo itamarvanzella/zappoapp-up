@@ -1,7 +1,7 @@
 {
-  "version": "1.2.11",
-  "releasedAt": "2026-12-23T14:30:00Z",
-  "notes": "Anti-loop ao retornar após encerramento por inatividade com atendente humano (até 2h pergunta 1/2 uma única vez, sem tumultuar a fila e encerrando em 5 min sem resposta).",
+  "version": "1.2.12",
+  "releasedAt": "2026-12-23T14:40:00Z",
+  "notes": "Janela unificada de 2h para pergunta de retorno em atendimentos encerrados por inatividade (iniciados pela loja ou com atendente humano).",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
