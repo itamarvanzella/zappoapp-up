@@ -1,7 +1,7 @@
 {
-  "version": "1.2.13",
-  "releasedAt": "2026-12-23T15:00:00Z",
-  "notes": "SLA de retorno do atendente ampliado para 30 min e correção ao recuperar atendimentos encerrados (renova o prazo cheio de 30 min sem fechar novamente).",
+  "version": "1.2.14",
+  "releasedAt": "2026-12-24T13:15:00Z",
+  "notes": "Seleção múltipla no Chat Interno (encaminhar várias para colegas/Geral ou atendimento aberto e apagar várias não lidas) + encaminhar mensagens de atendimento para outro atendimento.",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
