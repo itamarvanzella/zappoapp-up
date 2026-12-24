@@ -1,7 +1,7 @@
 {
-  "version": "1.2.15",
-  "releasedAt": "2026-12-24T14:20:00Z",
-  "notes": "Painel do Atendente IA agora exibe dinamicamente os minutos configurados de espera na fila no botão de Produção e nas dicas.",
+  "version": "1.2.16",
+  "releasedAt": "2026-12-24T15:00:00Z",
+  "notes": "Ajuste responsivo da tela Gerenciar Usuários e Setores no celular/Android (cards empilhados em largura total sem espremer textos ou cortar botões).",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
