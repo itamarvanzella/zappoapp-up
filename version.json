@@ -1,7 +1,7 @@
 {
-  "version": "1.2.16",
-  "releasedAt": "2026-12-24T15:00:00Z",
-  "notes": "Ajuste responsivo da tela Gerenciar Usuários e Setores no celular/Android (cards empilhados em largura total sem espremer textos ou cortar botões).",
+  "version": "1.2.17",
+  "releasedAt": "2026-12-24T15:30:00Z",
+  "notes": "Correção de OAuth redirect_uri_mismatch ao conectar Conta Google para e-mail de recuperação (reutiliza callback já autorizada de Drive/Contatos).",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
