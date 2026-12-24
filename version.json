@@ -1,7 +1,7 @@
 {
-  "version": "1.2.14",
-  "releasedAt": "2026-12-24T13:15:00Z",
-  "notes": "Seleção múltipla no Chat Interno (encaminhar várias para colegas/Geral ou atendimento aberto e apagar várias não lidas) + encaminhar mensagens de atendimento para outro atendimento.",
+  "version": "1.2.15",
+  "releasedAt": "2026-12-24T14:20:00Z",
+  "notes": "Painel do Atendente IA agora exibe dinamicamente os minutos configurados de espera na fila no botão de Produção e nas dicas.",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
