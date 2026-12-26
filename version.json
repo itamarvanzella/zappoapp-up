@@ -1,7 +1,7 @@
 {
-  "version": "1.2.18",
-  "releasedAt": "2026-12-24T21:15:00Z",
-  "notes": "Login e liberações administrativas por biometria (Passkeys/WebAuthn + Android nativo) e aviso ao vivo de novas atualizações.",
+  "version": "1.2.19",
+  "releasedAt": "2026-12-26T14:15:00Z",
+  "notes": "Correção na triagem de foto/documento sem texto (encerra sem jogar na fila se não escolher opção) e ajuste no anti-loop entre robôs para evitar falso positivo em clientes reais.",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
