@@ -1,7 +1,7 @@
 {
-  "version": "1.2.20",
-  "releasedAt": "2026-12-27T13:56:08Z",
-  "notes": "Cobrança automatizada D-1 (dias úteis, ciclo 5 dias úteis, aprovação manual ou envio automático, lista de exceção), parâmetros centralizados na aba Admin e calendário global unificado de dias úteis, feriados nacionais (fixos e móveis) e locais sincronizado entre Horários, Totem e Cobrança.",
+  "version": "1.2.21",
+  "releasedAt": "2026-12-27T19:57:02Z",
+  "notes": "Correção de cortes de texto no comprovante PDF do Assinador Eletrônico (URL completa na tarja, quebra por largura real, paginação automática para termos longos, SHA-256 completo, acentuação PT-BR e ajuste do fuso horário do OTP).",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
