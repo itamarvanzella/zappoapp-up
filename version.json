@@ -1,7 +1,7 @@
 {
-  "version": "1.2.22",
-  "releasedAt": "2026-12-28T12:18:45Z",
-  "notes": "Proteção automática da janela de 24h da API Oficial Meta (disparo de template oficial no Assumir/envio, banner com botão de convite no chat e bloqueio contra erro 131047), encerramento automático sem fila morta quando retorno fora de horário exceder 22h e primeiro nome limpo nas saudações.",
+  "version": "1.2.23",
+  "releasedAt": "2026-12-28T21:30:00Z",
+  "notes": "SLA não dispara cobrança de 'atendente ocupado' quando cliente envia apenas cortesia ('Ok', 'Obrigado', 'Valeu', emojis) após resposta do atendente, e triagem local ampliada de palavras-chave do setor Vendas (incluindo plurais em português).",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
