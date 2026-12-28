@@ -1,7 +1,7 @@
 {
-  "version": "1.2.23",
-  "releasedAt": "2026-12-28T21:30:00Z",
-  "notes": "SLA não dispara cobrança de 'atendente ocupado' quando cliente envia apenas cortesia ('Ok', 'Obrigado', 'Valeu', emojis) após resposta do atendente, e triagem local ampliada de palavras-chave do setor Vendas (incluindo plurais em português).",
+  "version": "1.2.24",
+  "releasedAt": "2026-12-28T22:00:00Z",
+  "notes": "Correção no Funil CRM com IA para calcular o valor proporcional correto do pedido (sem usar preço unitário isolado como total da venda fechada) e visualizador de imagens/PDF com zoom sem cortes e arraste livre em todas as direções.",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
