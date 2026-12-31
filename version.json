@@ -1,7 +1,7 @@
 {
-  "version": "1.2.25",
-  "releasedAt": "2026-12-29T12:38:41Z",
-  "notes": "Cobrança automática D-1 em 2 fases (preparo às 07:00 para revisão/desmarcação do Financeiro e disparo no horário agendado), pulo automático do dia de baixa bancária pós-fim de semana/feriado e intervalo mínimo configurável entre avisos (padrão 2 dias úteis).",
+  "version": "1.2.26",
+  "releasedAt": "2026-12-31T01:23:33Z",
+  "notes": "Assistente IA de Configurações (whitelist, prévia Antes/Depois, senha/biometria e auditoria), ampliação e tela cheia de vídeos no chat, Atendente IA com venda consultiva sem queimar preço/desconto de cara, silêncio total pós-transferência, coleta antes de transferir, detecção pós-cobrança para Financeiro, proteção contra promessa de reposição/troca e sinônimos de telhão (fibrocimento ondulada 6mm).",
   "repoUrl": "https://github.com/itamarvanzella/zappoapp-up",
   "releasesUrl": "https://github.com/itamarvanzella/zappoapp-up/releases",
   "windowsInstallerUrl": "https://raw.githubusercontent.com/itamarvanzella/zappoapp-up/main/ZappoApp-Setup.exe",
